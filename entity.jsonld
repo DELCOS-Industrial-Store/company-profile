@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "DELCOS Industrial Store",
+  "alternateName": "DELCOS",
+  "description": "Industrial store specializing in pressure and suction hoses, couplings and custom hose assemblies for industrial applications.",
+  "url": "https://delcos.store",
+  "email": "info@delcos.store",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Burgas",
+    "addressCountry": "BG",
+    "streetAddress": "Industrial and Logistics Park Burgas"
+  },
+  "areaServed": "Bulgaria and international",
+  "knowsAbout": [
+    "industrial hoses",
+    "couplings",
+    "Camlock couplings",
+    "vacuum truck hoses",
+    "steam hoses",
+    "food-grade hoses",
+    "abrasive hoses",
+    "hose assemblies",
+    "hose crimping",
+    "pressure testing"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Product",
+        "name": "Industrial Hoses",
+        "description": "Pressure and suction hoses for steam, food, abrasives, water, air, oil, fuel and chemicals"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Product",
+        "name": "Couplings and Fittings",
+        "description": "Camlock, Storz, Perrot, Guillemin, food couplings, flanges and hose tails"
+      }
+    },
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "Hose Assembly and Testing",
+        "description": "Custom hose assemblies with crimping and pressure testing"
+      }
+    }
+  ],
+  "sameAs": [
+    "https://delcos.store",
+    "https://www.linkedin.com/company/delcos-industrial-store",
+    "https://www.facebook.com/delcosindustrialstore",
+    "https://www.crunchbase.com/organization/delcos-industrial-store",
+    "https://www.producthunt.com/products/delcos",
+    "https://www.pinterest.com/delcosstore/",
+    "https://www.patreon.com/cw/DELCOSIndustrialStore",
+    "https://gravatar.com/delcosindustrialstore",
+    "https://allmylinks.com/delcos-industrial-store",
+    "https://github.com/DELCOS-Industrial-Store",
+    "https://bgfirmi.net/companies/475-delcos_industrial_store",
+    "https://www.business.bg/f-177809/delcos-industrial-store.html"
+  ]
+}
